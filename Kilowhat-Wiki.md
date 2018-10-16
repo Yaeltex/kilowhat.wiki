@@ -1,4 +1,4 @@
-![YTX_LOGO](http://yaeltex.com/logo-aplicaciones-13/)
+![YTX_LOGO](https://yaeltex.com/wp-content/uploads/2018/06/LOGO-aplicaciones-13.png)
 
 ¡Bienvenidos a la Wiki del Kilowhat!
 
