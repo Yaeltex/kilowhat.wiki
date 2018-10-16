@@ -1,4 +1,4 @@
-![YTX_LOGO](https://yaeltex.com/wp-content/uploads/2017/11/HEADER-LOGO-ESTRELLA2-01-01.png)![YTX_LOGO](https://yaeltex.com/wp-content/uploads/2017/11/HEADER-LOGO-YAELTEX2-01.png)
+![YTX_LOGO](http://yaeltex.com/logo-aplicaciones-13/)
 
 ¡Bienvenidos a la Wiki del Kilowhat!
 
